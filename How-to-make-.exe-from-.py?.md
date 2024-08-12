@@ -5,7 +5,7 @@ Here is the command to make .exe from .py:
 **pyinstaller --onefile mix2k.py**
 
 # Q2: Why you need to do the above process?
-## A2: In case that you wan the output file as .mp4 instead of the .mkv
+## A2: In case that you want the output file as .mp4 instead of the .mkv
 
 Here is the python code to modify the .mkv in to .mp4:
 
