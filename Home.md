@@ -1,4 +1,9 @@
 Welcome to the DIY-Karaoke-subtitle wiki!
+# FAQ:
+* How to use the mix2k.exe
+* How to 
+* How to 
+
 # How to use the mix2k.exe
 * Make sure ffmpeg.exe and all its *.dll files are copying to the same folder of the mix2k.exe since the .exe file will call the ffmpeg.exe
 
