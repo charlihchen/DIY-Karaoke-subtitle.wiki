@@ -1,5 +1,6 @@
 # Q: How to check audio channel?
-A: You can use VLC media player to check it.
+## A: You can use VLC media player to check it.
+
 你可以用 VLC media player
 
 來看看K檔有沒有"音軌"；
