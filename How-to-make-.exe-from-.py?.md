@@ -13,4 +13,4 @@ Here is the python code to modify the .mkv in to .mp4:
         base_name = os.path.splitext(os.path.basename(video_file))[0]
         output_file = f"{base_name} (DIY KTV).mkv"
 
-You can also modify the appending word (DIY KTV) to your preferred.
+You can also modify the appending word **(DIY KTV)** to your preferred.
