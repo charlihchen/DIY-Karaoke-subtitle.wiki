@@ -1,7 +1,7 @@
 Welcome to the DIY-Karaoke-subtitle wiki!
 # FAQ:
 * How to use the mix2k.exe
-* How to 
+* [How to check audio channel?](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/How-to-check-audio-channel%3F) 
 * How to 
 
 # How to use the mix2k.exe
