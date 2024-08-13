@@ -19,8 +19,8 @@ Learn Aegisub to make Karaoke SubTitle
 Line1 (Left alignment)
        Line2 (Right alignment)
 </pre>
-A1:\\
-By using "layer" aka. "Style" through the Styles Manager (Click Subtitle >> Styles Manager)\\
+A1:<br>
+By using "layer" aka. "Style" through the Styles Manager (Click Subtitle >> Styles Manager)<br>
 
 
 * You don't need the SubtitleEdit (https://github.com/SubtitleEdit/subtitleedit/releases) to do the video export, you can just use VLC (https://www.videolan.org/vlc/) to do so.
