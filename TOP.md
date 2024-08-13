@@ -5,7 +5,6 @@
 2. Learn Aegisub to make Karaoke SubTitle
 * Aegisub Lesson 10 by TJ FREE: https://youtu.be/4YTIaMeKXts?si=pqIaTC5BbWszUHp0
 * Karaoke subtitle effect by word(跳入整個字) vs by character/letter(滑入單字)
-
 <code>
 滑入[單字]效果 ([Character] effect)
 跳入[整字]效果 ([Word] effect)
