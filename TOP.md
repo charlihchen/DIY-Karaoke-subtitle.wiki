@@ -8,6 +8,7 @@
 
 <blockquote>
 滑入[單字]效果 ([Character] effect)
+
 跳入[整字]效果 ([Word] effect)
 </blockquote>
 
