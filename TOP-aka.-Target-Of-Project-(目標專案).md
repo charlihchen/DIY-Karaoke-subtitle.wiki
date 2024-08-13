@@ -14,6 +14,15 @@ Learn Aegisub to make Karaoke SubTitle
 
 ![image](https://github.com/user-attachments/assets/0a8bd4b0-fac0-4225-b0fb-bde5806517c3)
 
+* Q1: How to deploy 2 Subtitle lines as same as the professional Karaoke Song did?
+<pre>
+Line1 (Left alignment)
+       Line2 (Right alignment)
+</pre>
+A1:\\
+By using "layer" aka. "Style" through the Styles Manager (Click Subtitle >> Styles Manager)\\
+
+
 * You don't need the SubtitleEdit (https://github.com/SubtitleEdit/subtitleedit/releases) to do the video export, you can just use VLC (https://www.videolan.org/vlc/) to do so.
 
 By click on File > Stream > load media > Subtitle > Save as mp4 file
