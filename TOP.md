@@ -6,11 +6,10 @@
 * Aegisub Lesson 10 by TJ FREE: https://youtu.be/4YTIaMeKXts?si=pqIaTC5BbWszUHp0
 * Karaoke subtitle effect by word(跳入整個字) vs by character/letter(滑入單字)
 
-<blockquote>
+<pre>
 滑入[單字]效果 ([Character] effect)
-
 跳入[整字]效果 ([Word] effect)
-</blockquote>
+</pre>
 
 ![image](https://github.com/user-attachments/assets/0a8bd4b0-fac0-4225-b0fb-bde5806517c3)
 
