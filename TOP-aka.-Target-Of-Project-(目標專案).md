@@ -1,8 +1,9 @@
-# TOP  aka. Target Of Project (目標專案):
-1. To write a program called 1click2karaoke,exe aka. 12k.exe
+# Project 1(專案 1):
+Write a program called 1click2karaoke,exe aka. 12k.exe
 > Just load the MV file and click [Make a Karaoke song] button, the program will using UVr to separate vocal and instrumental as 2 files. Then call ffmpeg.exe to mix the MV file and the instrumental file into a Karaoke song file.
 
-2. Learn Aegisub to make Karaoke SubTitle
+# Project 2(專案 2):
+Learn Aegisub to make Karaoke SubTitle
 * Aegisub Lesson 10 by TJ FREE: https://youtu.be/4YTIaMeKXts?si=pqIaTC5BbWszUHp0
 * Karaoke subtitle effect by word(跳入整個字) vs by character/letter(滑入單字)
 
@@ -17,4 +18,5 @@
 
 By click on File > Stream > load media > Subtitle > Save as mp4 file
 
-3. TBD
+# Project 3(專案 3):
+TBD
