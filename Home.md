@@ -4,4 +4,4 @@ Welcome to the DIY-Karaoke-subtitle wiki!
 * [How to check audio channel?](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/How-to-check-audio-channel%3F) 
 * [How to make .exe from .py?](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/How-to-make-.exe-from-.py%3F) 
 
-# [TOP](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/TOP) aka. **T**arget **O**f **P**roject (目標專案):
+# [TOP aka. Target Of Project (目標專案)](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/TOP-aka.-Target-Of-Project-(%E7%9B%AE%E6%A8%99%E5%B0%88%E6%A1%88)):
