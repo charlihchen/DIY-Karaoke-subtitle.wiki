@@ -21,7 +21,7 @@ Line1 (Left alignment)
 </pre>
 A1:<br>
 By using "layer" aka. "Style" through the Styles Manager (Click Subtitle >> Styles Manager)<br>
-
+![image](https://github.com/user-attachments/assets/322d5cb0-b035-4713-9588-3110941fd2de)
 
 * You don't need the SubtitleEdit (https://github.com/SubtitleEdit/subtitleedit/releases) to do the video export, you can just use VLC (https://www.videolan.org/vlc/) to do so.
 
