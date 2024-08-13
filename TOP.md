@@ -7,9 +7,11 @@
 * Karaoke subtitle effect by word(跳入整個字) vs by character/letter(滑入單字)
 > 滑入[單字]效果 ([Character] effect)
 > 跳入[整字]效果 ([Word] effect)
+
 ![image](https://github.com/user-attachments/assets/0a8bd4b0-fac0-4225-b0fb-bde5806517c3)
 
 * You don't need the SubtitleEdit (https://github.com/SubtitleEdit/subtitleedit/releases) to do the video export, you can just use VLC (https://www.videolan.org/vlc/) to do so.
+
 By click on File > Stream > load media > Subtitle > Save as mp4 file
 
 3. TBD
