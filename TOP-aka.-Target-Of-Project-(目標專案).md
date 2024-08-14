@@ -10,6 +10,17 @@ Learn Aegisub to make Karaoke SubTitle
 <pre>
 滑入[單字]效果 ([Character] effect)
 跳入[整字]效果 ([Word] effect)
+
+滑入字效果:
+==========
+指令：\K
+(大寫的英文字母K)
+指令：\kf (功能效果與\K相同)
+
+打字效果:
+========
+指令：\k
+(小寫的英文字母k)
 </pre>
 
 ![image](https://github.com/user-attachments/assets/0a8bd4b0-fac0-4225-b0fb-bde5806517c3)
