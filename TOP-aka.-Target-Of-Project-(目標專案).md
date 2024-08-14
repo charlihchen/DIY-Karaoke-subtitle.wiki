@@ -34,6 +34,13 @@ Line1 (Left alignment)             Karaoke-Line1                     Karaoke-Lin
 A1:<br>
 By using "layer" aka. "Style" through the Styles Manager (Click Subtitle >> Styles Manager)<br>
 ![image](https://github.com/user-attachments/assets/322d5cb0-b035-4713-9588-3110941fd2de)
+<pre>
+將每行字幕交替設置形如K1/K2的樣式。 
+若不同行的字幕的時間相互重疊（對應歌曲中多句歌詞同時唱的情況），
+排在後面的字幕行的樣式會設置成K3/K4，
+若有字幕和這兩層都重疊則依此類推。
+</pre>
+SOURCE: https://github.com/MichiyamaKaren/aegisub-set-karaoke-style
 
 * You don't need the SubtitleEdit (https://github.com/SubtitleEdit/subtitleedit/releases) to do the video export, you can just use VLC (https://www.videolan.org/vlc/) to do so.
 
