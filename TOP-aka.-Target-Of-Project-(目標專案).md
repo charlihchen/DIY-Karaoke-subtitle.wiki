@@ -27,10 +27,13 @@ Learn Aegisub to make Karaoke SubTitle
 ![image](https://github.com/user-attachments/assets/0a8bd4b0-fac0-4225-b0fb-bde5806517c3)
 
 * Q1: How to deploy 2 Subtitle lines as same as the professional Karaoke Song did?
+<del>
 <pre>
 Line1 (Left alignment)             Karaoke-Line1                     Karaoke-Line1-Standby    .......
        Line2 (Right alignment)           Karaoke-Line2-Standby             Karaoke-Line2      .......
 </pre>
+</del>
+
 A1:<br>
 By using "layer" aka. "Style" through the Styles Manager (Click Subtitle >> Styles Manager)<br>
 ![image](https://github.com/user-attachments/assets/322d5cb0-b035-4713-9588-3110941fd2de)
