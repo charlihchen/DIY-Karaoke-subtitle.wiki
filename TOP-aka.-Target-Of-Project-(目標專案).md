@@ -5,6 +5,7 @@ Write a program called 1click2karaoke,exe aka. 12k.exe
 # Project 2(專案 2):
 Learn Aegisub to make Karaoke SubTitle
 * Aegisub Lesson 10 by TJ FREE: https://youtu.be/4YTIaMeKXts?si=pqIaTC5BbWszUHp0
+* https://github.com/MichiyamaKaren/aegisub-set-karaoke-style
 * Karaoke subtitle effect by word(跳入整個字) vs by character/letter(滑入單字)
 
 <pre>
