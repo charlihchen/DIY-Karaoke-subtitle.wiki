@@ -7,6 +7,8 @@ Learn Aegisub to make Karaoke SubTitle
 * Aegisub Lesson 10 by TJ FREE: https://youtu.be/4YTIaMeKXts?si=pqIaTC5BbWszUHp0
 * https://github.com/MichiyamaKaren/aegisub-set-karaoke-style
 * 經典的上下兩行卡拉OK字幕 (https://www.bilibili.com/read/cv18859297/)
+![image](https://github.com/user-attachments/assets/d1f7e59e-d421-4894-847a-f1f195a36be1)
+
 * 進唱提示
 * Karaoke subtitle effect by word(跳入整個字) vs by character/letter(滑入單字)
 
