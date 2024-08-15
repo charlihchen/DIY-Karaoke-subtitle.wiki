@@ -50,9 +50,9 @@ SOURCE: https://github.com/MichiyamaKaren/aegisub-set-karaoke-style
 
 <del>By click on File > Stream > load media > Subtitle > Save as mp4 file</del><br>
 You still need the SubtitleEdit.<br>
-Open AgiesubCreatedSubtitle.ass by SubtitleEdit >> Load MV.mp4 >> Export to mp4 video embedded with subtitle to MVwithSubtitle.mp4<br>
-Using UVr to separate vocalonly.mp3 and intrumental.mp3<br>
-Using mix2k.exe to mix MVwithSubtitle.mp4 and intrumental.mp3 into MVwithSubtitle (DIY KTV).mkv<br>
+Open **AgiesubCreatedSubtitle.ass** by SubtitleEdit >> Load MV.mp4 >> Export to mp4 video embedded with subtitle to **MVwithSubtitle.mp4**<br>
+Using UVr to separate vocalonly.mp3 and **instrumental.mp3**<br>
+Using mix2k.exe to mix **MVwithSubtitle.mp4** and **instrumental.mp3** into MVwithSubtitle (DIY KTV).mkv<br>
 
 # Project 3(專案 3):
 TBD
