@@ -1,1 +1,3 @@
 # Project 1(專案 1)
+Write a program called 1click2karaoke,exe aka. 12k.exe
+> Just load the MV file and click [Make a Karaoke song] button, the program will using UVr to separate vocal and instrumental as 2 files. Then call ffmpeg.exe to mix the MV file and the instrumental file into a Karaoke song file.
