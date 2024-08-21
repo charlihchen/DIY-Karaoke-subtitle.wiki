@@ -8,3 +8,6 @@ Welcome to the DIY-Karaoke-subtitle wiki!
 * [Project 1(專案 1)](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/Project-1(%E5%B0%88%E6%A1%88-1))
 * [Project 2(專案 2)](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/Project-2(%E5%B0%88%E6%A1%88-2))
 * [Project 3(專案 3)](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/Project-3(%E5%B0%88%E6%A1%88-3))
+
+## ETC aka. Extra Topic Consideration (額外的主題考慮):
+* TBD
