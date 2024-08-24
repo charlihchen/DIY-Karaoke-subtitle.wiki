@@ -11,3 +11,5 @@ Welcome to the DIY-Karaoke-subtitle wiki!
 
 # ETC aka. Extra Topic Consideration (額外的主題考慮):
 * TBD
+
+# TIP:
