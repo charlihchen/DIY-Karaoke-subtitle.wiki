@@ -6,7 +6,7 @@ Welcome to the DIY-Karaoke-subtitle wiki!
 
 # TOP aka. Target Of Project (目標專案):
 * [Project 1(專案 1)](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/Project-1(%E5%B0%88%E6%A1%88-1)) : Write a program called 1click2karaoke,exe aka. 12k.exe.
-* [Project 2(專案 2)](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/Project-2(%E5%B0%88%E6%A1%88-2))
+* [Project 2(專案 2)](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/Project-2(%E5%B0%88%E6%A1%88-2)) : Learn Aegisub to make Karaoke SubTitle.
 * [Project 3(專案 3)](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/Project-3(%E5%B0%88%E6%A1%88-3))
 
 # ETC aka. Extra Topic Consideration (額外的主題考慮):
