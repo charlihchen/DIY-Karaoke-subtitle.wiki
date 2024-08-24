@@ -3,4 +3,4 @@ Some syntax for mediawiki coding on Wiki.<br>
 SOURCE: ttps://www.mediawiki.org<br>
 * <code><pre>...</pre></code>
 * <code><code>...</code></code>
-* <pre></b></pre>
+* <code><br></code>
