@@ -14,4 +14,4 @@ Welcome to the DIY-Karaoke-subtitle wiki!
 
 # TIP:
 * [Tip 1](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/Tip-1) : To create folder under Repository on GitHub.
-* [Tip 2](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/Tip-2)
+* [Tip 2](https://github.com/charlihchen/DIY-Karaoke-subtitle/wiki/Tip-2) : Move file to folder under Repository on GitHub.
