@@ -1,3 +1,18 @@
 # Project 1(專案 1)
 Write a program called 1click2karaoke,exe aka. 12k.exe
 > Just load the MV file and click [Make a Karaoke song] button, the program will using UVr to separate vocal and instrumental as 2 files. Then call ffmpeg.exe to mix the MV file and the instrumental file into a Karaoke song file.
+<br>
+[唐睿](https://www.facebook.com/groups/1915014728785932/user/100000280131522/?__cft__[0]=AZVsvRRlG19S8fqilrAyhpTHBeoJQaNyioLKuBY8pe9ioJd9a4QsMvjBfNpXl4m1J2mBBINr8Em4DMd__f1bx_fZ7E0lhvkDdvibmsBowwdsvnzndp-QiifHBx0lSxYH_hFCnQ5piQ4kamMQEUWuwBvC1fV4arOjLqTURkz52bMj26FGv8mTOjCDLc8rr80Y3bgl4D98vvYmHHcUQ79imlrER6wOPKFGPh368tKpDG86XA&__tn__=-UC%2CP-R)
+Top contributor
+  ·   · 
+(Hunter KTV Converter v1.0軟體分享)
+前言：
+多年前Guo大有提供SpleeterGUI軟體非常好用，可以將Youtube下載的KTV影片的音軌去人聲後再併入原影片中達成雙音軌切換人聲及伴奏的KTV影片，不過後來該軟體已無維護更新無法使用了。剛好搭上現在AI的潮流，讓完全不懂Python的我透過與AI一問一答的方式花了約3天時間，中途反覆失敗及再次嘗試，完成這個KTV轉換程式(Hunter KTV Converter)
+Hunter KTV Converter功能說明：
+1. 將下載下來的影片檔(單軌)轉換成可唱歌的雙音軌(人生+伴奏)，讓使用者於歡唱時可自行切換
+2. 此程式使用的人聲分離模型是使用Demucs 最新的V4版本，是一種用於音樂源分離的深度學習模型，可將音軌分離成人聲、鼓、貝斯、其他樂器。
+3. 可批次處理多個mkv影片檔
+4. 實測處理單個影片檔約5分鐘左右，如有Nvidia卡支援CUDA則可以縮短至約25秒，時間節省非常多
+5. 有關程式環境安裝說明，我有把自己這幾天的安裝設定記錄做筆記下來，請參考「Hunter KTV Converter運行程式環境安裝設定.docx」
+Hunter KTV Converter軟體程式下載：
+[https://drive.google.com/.../1eMyjn9yUiiRFSaAaiEWBdT...](https://drive.google.com/drive/folders/1eMyjn9yUiiRFSaAaiEWBdT-5ElaJFamv?usp=sharing&fbclid=IwZXh0bgNhZW0CMTAAAR1Ua_vkcuKcHx7VWumuBmNas2c8cFbwirUj9Z4zJfzvVUdqykU2JLRzw6U_aem_mMwSspEYaDXwt2ftf_aUCg)
