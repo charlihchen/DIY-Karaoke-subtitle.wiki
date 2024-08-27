@@ -65,6 +65,10 @@ There you will find four stereo wav files sampled at 44.1 kHz: drums.wav, bass.w
 </pre>
 demucs **--mp3**<br>
 
+<pre>
+demucs --two-stems=vocals --mp3 "黃小玫 SANDY HXM - 【海と光】（屏東で会おうね！Let's meet in Pingtung! 我們在屏東見吧！）.mp4"
+</pre>
+
 第一個要求是 torchaudio 和 torch:<br>
 <pre>
 import torch
