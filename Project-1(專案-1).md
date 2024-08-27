@@ -2,7 +2,17 @@
 Write a program called 1click2karaoke,exe aka. 12k.exe
 > Just load the MV file and click [Make a Karaoke song] button, the program will using UVr to separate vocal and instrumental as 2 files. Then call ffmpeg.exe to mix the MV file and the instrumental file into a Karaoke song file.
 <br>
-[唐睿] posted on [CrazyKTV 電腦卡拉OK系統社團](https://www.facebook.com/groups/1915014728785932/)<br>
+Will check out the Demucs for the Project 1 after saw the posted by 唐睿.
+
+Demucs : Music Source Separation
+
+https://github.com/facebookresearch/demucs/blob/main/README.md
+
+pip install demucs<br>
+demucs --two-stems=vocals "audio.m4a"<br>
+
+[唐睿] posted on [CrazyKTV 電腦卡拉OK系統社團]<br>
+https://www.facebook.com/groups/1915014728785932/<br>
 (Hunter KTV Converter v1.0軟體分享)<br>
 前言：<br>
 多年前Guo大有提供SpleeterGUI軟體非常好用，可以將Youtube下載的KTV影片的音軌去人聲後再併入原影片中達成雙音軌切換人聲及伴奏的KTV影片，不過後來該軟體已無維護更新無法使用了。剛好搭上現在AI的潮流，讓完全不懂Python的我透過與AI一問一答的方式花了約3天時間，中途反覆失敗及再次嘗試，完成這個KTV轉換程式(Hunter KTV Converter)<br>
