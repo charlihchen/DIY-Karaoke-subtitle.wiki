@@ -39,3 +39,10 @@ File "C:\Users\charl\anaconda3\lib\site-packages\torchaudio\_backend\utils.py", 
 Fix:<br>
 pip install soundfile<br>
 pip install --upgrade torchaudio<br>
+
+<pre>
+The default model was recently changed to `htdemucs` the latest Hybrid Transformer Demucs model. 
+In some cases, this model can actually perform worse than previous models. 
+To get back the old default model use `-n mdx_extra_q`.
+</pre>
+demucs **-n mdx_extra_q**<br>
