@@ -68,6 +68,7 @@ demucs **--mp3**<br>
 <pre>
 demucs --two-stems=vocals --mp3 "黃小玫 SANDY HXM - 【海と光】（屏東で会おうね！Let's meet in Pingtung! 我們在屏東見吧！）.mp4"
 </pre>
+![image](https://github.com/user-attachments/assets/ae882794-9c2a-41b1-8623-ff804dae8074)
 
 第一個要求是 torchaudio 和 torch:<br>
 <pre>
