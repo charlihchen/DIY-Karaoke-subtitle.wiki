@@ -13,4 +13,4 @@ Hunter KTV Converter功能說明：
 4. 實測處理單個影片檔約5分鐘左右，如有Nvidia卡支援CUDA則可以縮短至約25秒，時間節省非常多
 5. 有關程式環境安裝說明，我有把自己這幾天的安裝設定記錄做筆記下來，請參考「Hunter KTV Converter運行程式環境安裝設定.docx」
 Hunter KTV Converter軟體程式下載：
-(https://drive.google.com/drive/folders/1eMyjn9yUiiRFSaAaiEWBdT-5ElaJFamv?usp=sharing&fbclid=IwZXh0bgNhZW0CMTAAAR1Ua_vkcuKcHx7VWumuBmNas2c8cFbwirUj9Z4zJfzvVUdqykU2JLRzw6U_aem_mMwSspEYaDXwt2ftf_aUCg)
+[(https://drive.google.com/drive/folders/1eMyjn9yUiiRFSaAaiEWBdT-5ElaJFamv?usp=sharing&fbclid=IwZXh0bgNhZW0CMTAAAR1Ua_vkcuKcHx7VWumuBmNas2c8cFbwirUj9Z4zJfzvVUdqykU2JLRzw6U_aem_mMwSspEYaDXwt2ftf_aUCg)](https://drive.google.com/drive/folders/1eMyjn9yUiiRFSaAaiEWBdT-5ElaJFamv?fbclid=IwY2xjawE6SvhleHRuA2FlbQIxMAABHVRr--Ry4pwfHtVa6a4GY1qzZzxwVvCKtSP1njMl_O9VR2rKRTYktHPDpQ_aem_mMwSspEYaDXwt2ftf_aUCg)
