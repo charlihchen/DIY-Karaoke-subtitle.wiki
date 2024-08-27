@@ -9,6 +9,8 @@ Demucs : Music Source Separation
 https://github.com/facebookresearch/demucs/blob/main/README.md
 
 pip install demucs<br>
+or<br>
+If you just want to use Demucs to separate tracks, you can install it with **python3 -m pip install -U demucs**</br>
 <pre>
 # If you only want to separate vocals out of an audio, 
 use `--two-stems=vocals` (You can also set to drums or bass)
