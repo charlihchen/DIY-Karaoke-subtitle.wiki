@@ -10,7 +10,7 @@ https://github.com/facebookresearch/demucs/blob/main/README.md
 
 pip install demucs<br>
 or<br>
-If you just want to use Demucs to separate tracks, you can install it with **python3 -m pip install -U demucs**</br>
+If you just want to use Demucs to separate tracks, you can install it with **python -m pip install -U demucs**</br>
 
 https://pytorch.ac.cn/audio/stable/tutorials/hybrid_demucs_tutorial.html
 
