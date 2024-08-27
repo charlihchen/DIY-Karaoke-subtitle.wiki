@@ -15,6 +15,13 @@ use `--two-stems=vocals` (You can also set to drums or bass)
 </pre>
 demucs --two-stems=vocals "audio.m4a"<br>
 The separated result will save as .wav and within sub-folder called "separated"</br>
+<pre>
+\separated\htdemucs\audio\
+no_vocals.wav
+vocals.wav
+</pre>
+如果想要輸出為 MP3， 則要用參數 **--mp3**:<br>
+demucs --two-stems=vocals --mp3 "audio.m4a"<br>
 
 [唐睿] posted on [CrazyKTV 電腦卡拉OK系統社團]<br>
 https://www.facebook.com/groups/1915014728785932/<br>
