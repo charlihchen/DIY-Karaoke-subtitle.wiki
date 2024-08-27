@@ -64,3 +64,9 @@ There you will find four stereo wav files sampled at 44.1 kHz: drums.wav, bass.w
 (or .mp3 if you used the --mp3 option).
 </pre>
 demucs **--mp3**<br>
+
+第一個要求是 torchaudio 和 torch:<br>
+<pre>
+import torch
+import torchaudio
+</pre>
