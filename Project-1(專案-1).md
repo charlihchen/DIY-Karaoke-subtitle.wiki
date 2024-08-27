@@ -11,6 +11,11 @@ https://github.com/facebookresearch/demucs/blob/main/README.md
 pip install demucs<br>
 or<br>
 If you just want to use Demucs to separate tracks, you can install it with **python -m pip install -U demucs**</br>
+<pre>
+To verify if Demucs is running, you can execute the command "demucs --help" in your command line interface (CLI). 
+This command should display the help information for Demucs, including available options and usage instructions. 
+If you see this information, it indicates that Demucs is properly installed and functioning.
+</pre>
 
 https://pytorch.ac.cn/audio/stable/tutorials/hybrid_demucs_tutorial.html
 
