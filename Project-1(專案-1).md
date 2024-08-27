@@ -16,6 +16,7 @@ To verify if Demucs is running, you can execute the command "demucs --help" in y
 This command should display the help information for Demucs, including available options and usage instructions. 
 If you see this information, it indicates that Demucs is properly installed and functioning.
 </pre>
+![image](https://github.com/user-attachments/assets/3609994c-bd14-44f0-a6a2-9178954332aa)
 
 https://pytorch.ac.cn/audio/stable/tutorials/hybrid_demucs_tutorial.html
 
