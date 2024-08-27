@@ -46,3 +46,9 @@ In some cases, this model can actually perform worse than previous models.
 To get back the old default model use `-n mdx_extra_q`.
 </pre>
 demucs **-n mdx_extra_q**<br>
+<pre>
+Separated tracks are stored in the separated/MODEL_NAME/TRACK_NAME folder. 
+There you will find four stereo wav files sampled at 44.1 kHz: drums.wav, bass.wav, other.wav, vocals.wav 
+(or .mp3 if you used the --mp3 option).
+</pre>
+demucs **--mp3**<br>
