@@ -9,6 +9,10 @@ Demucs : Music Source Separation
 https://github.com/facebookresearch/demucs/blob/main/README.md
 
 pip install demucs<br>
+<pre>
+# If you only want to separate vocals out of an audio, 
+use `--two-stems=vocals` (You can also set to drums or bass)
+</pre>
 demucs --two-stems=vocals "audio.m4a"<br>
 The separated result will save as .wav and within sub-folder called "separated"</br>
 
