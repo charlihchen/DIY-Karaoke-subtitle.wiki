@@ -10,6 +10,7 @@ https://github.com/facebookresearch/demucs/blob/main/README.md
 
 pip install demucs<br>
 demucs --two-stems=vocals "audio.m4a"<br>
+The separated result will save as .wav and within sub-folder called "separated"</br>
 
 [唐睿] posted on [CrazyKTV 電腦卡拉OK系統社團]<br>
 https://www.facebook.com/groups/1915014728785932/<br>
