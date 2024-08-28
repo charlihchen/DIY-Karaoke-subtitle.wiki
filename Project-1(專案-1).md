@@ -2,6 +2,9 @@
 Write a program called **1click2karaoke.exe** aka. **12k.exe**
 > Just load the MV file and click [Make a Karaoke song] button, the program will using <s>UVr</s> => Demucs to separate vocal(vocals.wav/vocals.mp3) and instrumental(no_vocals.wav or no_vocals.mp3) as 2 files. Then call ffmpeg.exe to mix the MV file and the instrumental(no_vocals.wav or no_vocals.mp3) file into a Karaoke song file.
 <br>
+
+![image](https://github.com/user-attachments/assets/5cd0fe66-b3ae-4e9a-8452-ea483bc16055)
+
 Will check out the **Demucs** for the Project 1 after saw the posted by 唐睿.
 
 Demucs : Music Source Separation
