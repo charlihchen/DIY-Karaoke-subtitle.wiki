@@ -8,7 +8,7 @@
 ## Step 4: input "python 12k.py" to run the program
 
 That is all.
-
+<hr>
 Your PC python environment for running the 12k.py will missing lots of module, don't panic.<br>
 Just input **pip install "not found module name"** to install the module for python environment that required by 12k.py<br>
 Keep installing those missed module and then re-run python 12k.py till no error.<br>
