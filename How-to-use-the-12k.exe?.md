@@ -13,7 +13,7 @@ Your PC python environment for running the 12k.py will missing lots of module, d
 Just input **pip install "not found module name"** to install the module for python environment that required by 12k.py<br>
 Keep installing those missed module and then re-run python 12k.py till no error.<br>
 
-Here are those installation that I test 12k.py:<br>
+Here are those installations steps with screenshot that took while I test the 12k.py:<br>
 Frist error popup:<br>
 ![image](https://github.com/user-attachments/assets/8013e886-69f0-4bcb-b4fe-4ce6155b2e63)
 
