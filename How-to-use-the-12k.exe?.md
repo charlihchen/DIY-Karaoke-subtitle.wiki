@@ -1,5 +1,7 @@
 # How to use the 12k.exe?
-(12k stands for 1 click to Karaoke song)
+(12k stands for 1 click to Karaoke song)<br>
+![image](https://github.com/user-attachments/assets/aafa41f9-1e53-4f61-91a7-a8be67879abf)
+
 ## Step 1: Download the 12k.exe and copy ffmpeg.exe over to have both file in the same folder
 ## Step 2: Make sure you have install Python on your PC
 ### Option 1: install from python.org : https://www.python.org/downloads/
