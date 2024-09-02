@@ -88,7 +88,7 @@ import torchaudio
 </pre>
 <hr>
 Thanks Andrew Sun who created the SmartToKTV_v1.0(智慧產生左伴右唱影片) that is accomplishing my goal of Project 1.<br>
-You can download the file at [https://drive.google.com/drive/folders/1viFzki6_tiKWmdt3CA7kHqBEwm1vuBQ7?fbclid=IwY2xjawFCIPVleHRuA2FlbQIxMAABHdLe6Cy89Q5x5moYm5niM7Uc8y0yZiHDwBkQj-iYnBETH445Hk8rP3MWGA_aem_CQt73cIv7FrLNp6m8MHvBA](https://drive.google.com/drive/folders/1viFzki6_tiKWmdt3CA7kHqBEwm1vuBQ7?fbclid=IwY2xjawFCIPVleHRuA2FlbQIxMAABHdLe6Cy89Q5x5moYm5niM7Uc8y0yZiHDwBkQj-iYnBETH445Hk8rP3MWGA_aem_CQt73cIv7FrLNp6m8MHvBA)<br>
+You can download the file at [Google Drive](https://drive.google.com/drive/folders/1viFzki6_tiKWmdt3CA7kHqBEwm1vuBQ7?fbclid=IwY2xjawFCIPVleHRuA2FlbQIxMAABHdLe6Cy89Q5x5moYm5niM7Uc8y0yZiHDwBkQj-iYnBETH445Hk8rP3MWGA_aem_CQt73cIv7FrLNp6m8MHvBA)<br>
 I wish my 12k.py or 12k.exe could do the drag and drop instead of browsing the input video file as SmartToKTV_v1.0 did<br>
 BTW, Andrew's SmartToKTV_v1.0 is using spletter to extract(分離) vocal(人聲) and no-vocal(伴奏)<br>
 It is nice DOS batch programming.<br>
